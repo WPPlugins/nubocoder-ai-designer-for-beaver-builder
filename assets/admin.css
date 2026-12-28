@@ -1,0 +1,68 @@
+/* The plugin's Tools screen (NBAI_Admin). */
+
+/* Reports: the email choice shows only while "tell me" is ticked. */
+.nbai-notify:not(:has([name=notify_on]:checked)) .nbai-email-choice { display: none; }
+
+/* Reports: long texts fold; summary shows the cut or "less". */
+.nbai-more[open] .nbai-cut,
+.nbai-more:not([open]) .nbai-less { display: none; }
+.nbai-more[open] summary { float: right; margin-left: 8px; }
+
+/* Changes to apply: one folding table per group. */
+.nbai-proposal__plan { list-style: disc; margin-left: 1.5em; }
+.nbai-proposal__count { margin: 12px 0; }
+.nbai-proposal__group { border: 1px solid #dcdcde; border-radius: 4px; margin: 0 0 8px; background: #fff; }
+.nbai-proposal__group > summary { cursor: pointer; padding: 10px 12px; }
+.nbai-proposal__group[open] > summary { border-bottom: 1px solid #dcdcde; }
+.nbai-proposal__n { color: #646970; margin-left: 8px; }
+.nbai-proposal__table { border: 0; box-shadow: none; table-layout: fixed; }
+.nbai-proposal__table code { word-break: break-word; }
+.nbai-proposal__table th { font-weight: 600; }
+.nbai-proposal__table td { vertical-align: middle; }
+.nbai-proposal__table th:nth-child(1) { width: 30%; }
+.nbai-proposal__table th:nth-child(3) { width: 28px; }
+.nbai-proposal__more td { border-top: 0; padding-top: 0; }
+.nbai-proposal__device { display: inline-block; margin-left: 6px; padding: 0 6px; border-radius: 3px; background: #f0f0f1; color: #50575e; font-size: 12px; }
+.nbai-proposal__before code { color: #646970; }
+.nbai-proposal__after code { font-weight: 600; }
+.nbai-proposal__arrow { color: #8c8f94; text-align: center; }
+.nbai-proposal__unset { color: #8c8f94; }
+.nbai-proposal__swatch { display: inline-block; width: 14px; height: 14px; margin-right: 6px; vertical-align: -2px; border: 1px solid rgba(0, 0, 0, .2); border-radius: 3px; }
+
+/* Former inline styles of the screen's HTML (same declarations; !important keeps them above core's own rules, as inline styles were). */
+.nbai-muted { color: #646970 !important; }
+.nbai-w900 { max-width: 900px !important; }
+.nbai-col-200 { width: 200px !important; }
+.nbai-w960 { max-width: 960px !important; }
+.nbai-red { color: #d63638 !important; }
+.nbai-col-120 { width: 120px !important; }
+.nbai-nowrap { white-space: nowrap !important; }
+.nbai-inline { display: inline !important; }
+.nbai-orange { color: #b26200 !important; }
+.nbai-green { color: #008a20 !important; }
+.nbai-col-70 { width: 70px !important; }
+.nbai-col-28 { width: 28px !important; }
+.nbai-col-150 { width: 150px !important; }
+.nbai-pre-line { white-space: pre-line !important; }
+.nbai-wrap-any { overflow-wrap: anywhere !important; }
+.nbai-scrollbox-400 { max-width: 900px !important; max-height: 400px !important; overflow: auto !important; background: #f6f7f7 !important; padding: 12px !important; }
+.nbai-banner { max-width: 900px !important; margin: 2.5em 0 1em !important; padding: 20px 24px !important; border-radius: 8px !important; background: linear-gradient(120deg,#1d2327 0%,#2c3338 55%,#135e96 100%) !important; color: #fff !important; display: flex !important; flex-wrap: wrap !important; align-items: center !important; gap: 16px 32px !important; }
+.nbai-w640 { max-width: 640px !important; }
+.nbai-danger-box { max-width: 640px !important; margin-top: 1.5em !important; padding: 16px 20px !important; border: 2px solid #d63638 !important; background: #fcf0f1 !important; }
+.nbai-info-box { max-width: 640px !important; border-left: 4px solid #2271b1 !important; }
+.nbai-scrollbox-300 { max-height: 300px !important; overflow: auto !important; background: #f6f7f7 !important; padding: 12px !important; }
+.nbai-filters-bar { margin: 1em 0 !important; display: flex !important; flex-wrap: wrap !important; gap: 8px !important; align-items: center !important; }
+.nbai-banner__text { margin: 0 !important; color: #dcdcde !important; }
+.nbai-banner__title { margin: 0 0 6px !important; font-size: 17px !important; font-weight: 600 !important; line-height: 1.35 !important; color: #fff !important; }
+.nbai-banner__eyebrow { margin: 0 0 6px !important; font-size: 11px !important; font-weight: 600 !important; letter-spacing: .08em !important; text-transform: uppercase !important; color: #f0c33c !important; }
+.nbai-credit { margin-top: 2em !important; color: #646970 !important; }
+.nbai-mt1 { margin-top: 1em !important; }
+.nbai-mt0 { margin-top: 0 !important; }
+.nbai-ml12 { margin-left: 12px !important; }
+.nbai-disc { list-style: disc !important; margin-left: 3em !important; }
+.nbai-float-none { float: none !important; }
+.nbai-banner__body { flex: 1 1 380px !important; }
+.nbai-summary { cursor: pointer !important; list-style: none !important; }
+.nbai-button-danger-outline { color: #d63638 !important; border-color: #d63638 !important; }
+.nbai-banner__button { background: #f0c33c !important; border-color: #f0c33c !important; color: #1d2327 !important; font-weight: 600 !important; }
+.nbai-button-danger { background: #d63638 !important; border-color: #d63638 !important; }
